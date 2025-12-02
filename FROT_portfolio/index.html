@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05050a" />
+    <title>Turning Chaos into Constellations</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/styles.css" />
+  </head>
+  <body>
+    <!-- Floating background elements -->
+    <canvas id="particleCanvas" aria-hidden="true"></canvas>
+    <div class="floating-orbs" aria-hidden="true">
+      <span class="orb orb-one" data-speed="0.15"></span>
+      <span class="orb orb-two" data-speed="0.25"></span>
+      <span class="orb orb-three" data-speed="0.35"></span>
+    </div>
+
+    <div class="central-logo" aria-hidden="true">
+      <img src="./assets/logos/FROT_LOGO.png" alt="FROT Logo watermark" />
+    </div>
+
+    <!-- Navigation -->
+    <header class="site-header">
+      <a class="logo" href="#hero" aria-label="FROT Logo">
+        <img src="./assets/logos/FROT_LOGO.png" alt="FROT" />
+        <span>FROT</span>
+      </a>
+      <nav class="main-nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Stack</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="ghost-btn" href="#contact">Let's talk</a>
+    </header>
+
+    <div class="scroll-progress" aria-hidden="true">
+      <span class="scroll-progress-bar"></span>
+    </div>
+
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero" data-parallax>
+        <p class="eyebrow hero-eyebrow reveal" data-delay="0s">
+          Front-end Android · Flutter · Kotlin Jetpack
+        </p>
+        <h1
+          class="hero-title reveal"
+          data-delay="0.1s"
+          aria-label="WELCOME TO FROT ANDROID DEVS"
+        >
+          FROT crafts
+          <span class="line-break">front-end</span> Android
+          <br />
+          with <span class="highlight typing" data-text="Flutter & Kotlin"></span>
+        </h1>
+        <p class="hero-subtitle reveal" data-delay="0.2s">
+          I am a front-end Android specialist blending <strong>Flutter</strong> craft with
+          <strong>Kotlin Jetpack</strong> precision. I architect UI layers, system overlays,
+          and live data flows that keep WebRTC calls, Firebase notifications, and
+          WebSocket dashboards in perfect sync.
+        </p>
+        <div class="hero-cta reveal" data-delay="0.3s">
+          <a class="primary-btn" href="#projects">View Code</a>
+          <a class="secondary-btn" href="#stack">Capabilities</a>
+          <a class="ghost-btn subtle" href="mailto:hello@frot.studio">Book a call</a>
+        </div>
+        <div class="hero-pill-trail reveal" data-delay="0.35s">
+          <span class="pill">WebRTC Overlays</span>
+          <span class="pill">Firebase FCM</span>
+          <span class="pill">Live WebSockets</span>
+          <span class="pill">API Bridges</span>
+        </div>
+
+        <div class="android-dev-panels reveal" data-delay="0.45s">
+          <article class="hero-skills">
+            <p class="hero-skills-label">Signal focus</p>
+            <ul>
+              <li>WebRTC overlays + realtime comms</li>
+              <li>Firebase FCM notifications & TTS</li>
+              <li>WebSocket dashboards + sync loops</li>
+              <li>Flutter + Kotlin Jetpack UI build</li>
+              <li>Overlay permissions & API bridges</li>
+            </ul>
+          </article>
+          <div class="device-stack" aria-hidden="true">
+            <div class="device device-phone">
+              <div class="device-screen">
+                <span class="screen-label">Android</span>
+                <span class="screen-pill">Overlay UI</span>
+                <span class="screen-metric">FCM Hooks</span>
+              </div>
+            </div>
+            <div class="device device-fold">
+              <div class="device-screen">
+                <span class="screen-label">Flutter</span>
+                <span class="screen-pill">Adaptive</span>
+                <span class="screen-metric">60fps UI</span>
+              </div>
+            </div>
+            <div class="device device-watch">
+              <div class="device-screen">
+                <span class="screen-label">Data</span>
+                <span class="screen-pill">WebSockets</span>
+                <span class="screen-metric">Sync</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-metrics reveal" data-delay="0.5s">
+          <article class="metric-card">
+            <p class="metric-label">Realtime surfaces</p>
+            <p class="metric-value">2M+ events/day</p>
+            <p>Overlay HUDs reacting to WebRTC + WebSocket telemetry.</p>
+          </article>
+          <article class="metric-card">
+            <p class="metric-label">Deployment speed</p>
+            <p class="metric-value">< 2 weeks</p>
+            <p>Ship Kotlin Jetpack UI + Flutter feature parity in tandem.</p>
+          </article>
+          <article class="metric-card">
+            <p class="metric-label">Crash-free UI</p>
+            <p class="metric-value">99.7%</p>
+            <p>Front-end guardrails for API, FCM, and overlay services.</p>
+          </article>
+        </div>
+
+        <div class="scroll-indicator reveal" data-delay="0.55s" aria-hidden="true">
+          <span>Scroll to explore</span>
+          <div class="indicator-line">
+            <span></span>
+          </div>
+        </div>
+        
+        <div class="parallax-layers" aria-hidden="true">
+          <div class="layer layer-one" data-speed="-0.08"></div>
+          <div class="layer layer-two" data-speed="0.05"></div>
+          <div class="layer layer-three" data-speed="0.12"></div>
+        </div>
+      </section>
+
+    <!-- Stack Section -->
+      <section class="section stack" id="stack">
+        <div class="section-header">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Front-end Android systems engineered for touch</h2>
+        </div>
+        <div class="stack-grid">
+          <article class="stack-card">
+            <div class="stack-icon">◎</div>
+            <h3>Flutter surfaces</h3>
+            <p>
+              Motion-rich Flutter UI kits, theming systems, and multi-device
+              breakpoints with pixel-perfect fidelity.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Flutter</span>
+              <span class="chip">Dart</span>
+              <span class="chip">Rive/Lottie</span>
+            </div>
+          </article>
+          <article class="stack-card">
+            <div class="stack-icon">◇</div>
+            <h3>Kotlin Jetpack UI</h3>
+            <p>
+              Compose-first flows, Material 3 systems, and overlay-safe
+              navigation with tactile micro-interactions.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Compose</span>
+              <span class="chip">MotionLayout</span>
+              <span class="chip">System UI</span>
+            </div>
+          </article>
+          <article class="stack-card">
+            <div class="stack-icon">✦</div>
+            <h3>Realtime comms</h3>
+            <p>
+              WebRTC call layers, encrypted WebSocket bridges, and Firebase FCM
+              orchestrations tuned for UX.
+            </p>
+            <div class="chip-row">
+              <span class="chip">WebRTC</span>
+              <span class="chip">WebSockets</span>
+              <span class="chip">Firebase FCM</span>
+            </div>
+          </article>
+          <article class="stack-card">
+            <div class="stack-icon">∞</div>
+            <h3>API choreography</h3>
+            <p>
+              REST/GraphQL integration layers with caching, error choreography,
+              and observability baked into the UI state.
+            </p>
+            <div class="chip-row">
+              <span class="chip">API Contracts</span>
+              <span class="chip">Clean Arch</span>
+              <span class="chip">CI-ready</span>
+            </div>
+          </article>
+        </div>
+        <div class="signal-grid">
+          <article class="signal-card">
+            <h4>What I'm good at</h4>
+            <ul>
+              <li>WebRTC integration & media overlays</li>
+              <li>Firebase (FCM) orchestration</li>
+              <li>WebSocket dashboards & sync</li>
+              <li>Flutter + Kotlin UI systems</li>
+              <li>API integration & state hygiene</li>
+              <li>Overlay-safe front-end patterns</li>
+            </ul>
+          </article>
+          <article class="signal-card">
+            <h4>Delivery signals</h4>
+            <ul>
+              <li>Design-to-build iterations with figma tokens</li>
+              <li>Performance budgets & frame metrics</li>
+              <li>Accessibility-first color & motion choices</li>
+              <li>CI-ready widget + compose testing</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="section about" id="about">
+        <div class="section-header">
+          <p class="eyebrow">About</p>
+          <h2>Front-end Android dev obsessed with live, tactile UI</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <p>
+              I translate product intent into Flutter widgets and Kotlin Jetpack
+              components that feel immediate, precise, and calm under stress.
+              From HUD overlays to commerce dashboards, every surface is tuned to
+              respond at 120Hz with measurable delight.
+            </p>
+            <p>
+              My focus sits where signals meet UI: shaping how Firebase FCM
+              payloads animate, how WebRTC states stay readable, and how APIs
+              recover gracefully so users never see the chaos underneath.
+            </p>
+          </div>
+          <div class="about-card reveal">
+            <div class="card-glass">
+              <p class="card-title">Build principles</p>
+              <ul>
+                <li>Design systems + tokens drive every pixel.</li>
+                <li>Motion and haptics guide attention, never distract.</li>
+                <li>Observability baked into UI to catch regressions.</li>
+              </ul>
+              <div class="signature">— FROT</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects Section -->
+      <section class="section projects" id="projects">
+        <div class="section-header">
+          <p class="eyebrow">Selected Work</p>
+          <h2>Front-end Android launches</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card reveal" data-delay="0s">
+            <div class="project-image gradient-one"></div>
+            <div class="project-content">
+              <h3>Voice Notify</h3>
+              <p>
+                A Kotlin + Flutter TTS notification layer that listens for
+                Firebase payloads, narrates them instantly, and respects Android
+                overlay + focus rules.
+              </p>
+              <div class="project-actions">
+                <a href="#contact" class="primary-btn subtle">Discuss</a>
+                <a href="mailto:hello@frot.studio" class="secondary-btn subtle">Request repo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-delay="0.1s">
+            <div class="project-image gradient-two"></div>
+            <div class="project-content">
+              <h3>MusiAi</h3>
+              <p>
+                A wake-word aware music container pairing Flutter visuals with a
+                Kotlin audio service so tracks, voice search, and AI curation
+                stay in sync.
+              </p>
+              <div class="project-actions">
+                <a href="#contact" class="primary-btn subtle">Discuss</a>
+                <a href="mailto:hello@frot.studio" class="secondary-btn subtle">Request repo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-delay="0.2s">
+            <div class="project-image gradient-three"></div>
+            <div class="project-content">
+              <h3>Assistor</h3>
+              <p>
+                A cross-platform TODO system using Compose + Flutter widgets to
+                sync tasks, reminders, and offline states through clean API
+                contracts.
+              </p>
+              <div class="project-actions">
+                <a href="#contact" class="primary-btn subtle">Discuss</a>
+                <a href="mailto:hello@frot.studio" class="secondary-btn subtle">Request repo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-delay="0.3s">
+            <div class="project-image gradient-four"></div>
+            <div class="project-content">
+              <h3>MyGuy</h3>
+              <p>
+                A conversational assistant that blends Compose chat surfaces with
+                online APIs, typing indicators, and overlay replies for quick
+                actions.
+              </p>
+              <div class="project-actions">
+                <a href="#contact" class="primary-btn subtle">Discuss</a>
+                <a href="mailto:hello@frot.studio" class="secondary-btn subtle">Request repo</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card reveal" data-delay="0.4s">
+            <div class="project-image gradient-five"></div>
+            <div class="project-content">
+              <h3>DeepBlu</h3>
+              <p>
+                A WebSocket-first chatbot with adaptive theming, typing beams,
+                and realtime sentiment cues tuned for Android + Flutter shells.
+              </p>
+              <div class="project-actions">
+                <a href="#contact" class="primary-btn subtle">Discuss</a>
+                <a href="mailto:hello@frot.studio" class="secondary-btn subtle">Request repo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="section services" id="services">
+        <div class="section-header">
+          <p class="eyebrow">What I Do</p>
+          <h2>Professional front-end Android delivery</h2>
+        </div>
+        <div class="service-grid">
+          <div class="service-card reveal">
+            <div class="icon" aria-hidden="true">✦</div>
+            <h3>Interface Architecture</h3>
+            <p>
+              Compose + Flutter component libraries, motion specs, and token
+              systems ready for scale.
+            </p>
+          </div>
+          <div class="service-card reveal">
+            <div class="icon" aria-hidden="true">▱</div>
+            <h3>Creative Engineering</h3>
+            <p>
+              Building silky UI layers with overlay permissions, haptics, and
+              WebRTC-safe UI states.
+            </p>
+          </div>
+          <div class="service-card reveal">
+            <div class="icon" aria-hidden="true">◔</div>
+            <h3>Art Direction</h3>
+            <p>
+              Crafting Material color stories, iconography, and microcopy that
+              sell the product vision.
+            </p>
+          </div>
+          <div class="service-card reveal">
+            <div class="icon" aria-hidden="true">∞</div>
+            <h3>Immersive Labs</h3>
+            <p>
+              Prototyping sensor-aware gestures, on-device ML cues, and ambient
+              overlays for new device classes.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="section contact" id="contact">
+        <div class="section-header">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s ship your front-end Android surface</h2>
+        </div>
+        <p class="contact-text">
+          Email me at <a href="mailto:hello@frot.studio">hello@frot.studio</a>
+          and we’ll craft the Flutter or Kotlin interface, overlay, or WebRTC
+          touchpoint your roadmap needs.
+        </p>
+        <div class="contact-actions">
+          <a class="primary-btn" href="mailto:hello@frot.studio">Email</a>
+          <a class="secondary-btn" href="https://www.linkedin.com" target="_blank" rel="noreferrer noopener"
+            >LinkedIn</a
+          >
+          <a class="secondary-btn" href="https://www.instagram.com" target="_blank" rel="noreferrer noopener"
+            >Instagram</a
+          >
+          <a class="secondary-btn" href="https://x.com" target="_blank" rel="noreferrer noopener">X / Twitter</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Frot Studio. All constellations reserved.</p>
+    </footer>
+
+    <script src="./assets/js/app.js" defer></script>
+  </body>
+</html>
